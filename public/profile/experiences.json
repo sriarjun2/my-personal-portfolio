@@ -1,0 +1,61 @@
+{
+  "intro": "Currently focused on building strong engineering fundamentals through certifications, consistent DSA practice, and hands-on projects. Editable placeholders are included below for upcoming internships and hackathons.",
+  "experiences": [
+    {
+      "title": "Tata Consultancy Services (TCS) Certification",
+      "subtitle": "Tata Consultancy Services",
+      "workType": "Certification",
+      "dateText": "Issued Jan 2026",
+      "workDescription": [
+        "Completed professional foundational certification program focusing on **industry-standard software engineering methodologies**."
+      ]
+    },
+    {
+      "title": "AWS Cloud Certifications",
+      "subtitle": "Amazon Web Services (Preparation)",
+      "workType": "Cloud Learning",
+      "dateText": "In Progress",
+      "workDescription": [
+        "Building core competencies in **cloud architecture**, **security**, **compliance**, and **scalable cloud infrastructure**."
+      ]
+    },
+    {
+      "title": "Data Structures & Algorithms Practice",
+      "subtitle": "LeetCode & Java Problem Solving",
+      "workType": "Coding Profile",
+      "dateText": "Ongoing",
+      "workDescription": [
+        "Practicing core Data Structures and Algorithms in **Java** to strengthen problem-solving logic and algorithmic efficiency.",
+        "Active coding profile on [LeetCode](https://leetcode.com/u/sriarjun23/)."
+      ]
+    },
+    {
+      "title": "Personal Software Projects",
+      "subtitle": "GitHub",
+      "workType": "Learning Journey",
+      "dateText": "Ongoing",
+      "workDescription": [
+        "Applying programming, web technologies, and AI & Data Science coursework in practical builds including **Smart Expense Tracker**.",
+        "Code and repositories hosted on [GitHub](https://github.com/sriarjun2)."
+      ]
+    },
+    {
+      "title": "Software Engineering Internship (Editable Placeholder)",
+      "subtitle": "Organization Name · Update when completed",
+      "workType": "Internship",
+      "dateText": "Upcoming",
+      "workDescription": [
+        "Editable placeholder for future internship roles, responsibilities, and measurable outcomes in `public/profile/experiences.json`."
+      ]
+    },
+    {
+      "title": "Hackathons & Achievements (Editable Placeholder)",
+      "subtitle": "Competitions, Events & Recognitions",
+      "workType": "Achievements",
+      "dateText": "Editable",
+      "workDescription": [
+        "Editable placeholder for hackathon participations, coding contest milestones, or academic achievements."
+      ]
+    }
+  ]
+}

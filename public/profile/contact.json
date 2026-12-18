@@ -1,0 +1,36 @@
+{
+  "intro": "I'm always glad to connect regarding software development internships, collaborative projects, or learning opportunities.",
+  "email": "sriarjun185@gmail.com",
+  "personalEmail": "arjunvenkadesh8@gmail.com",
+  "location": "Salem / Karur, Tamil Nadu, India",
+  "availability": "Open to Internships & Entry-Level Software Roles",
+  "formspreeEndpoint": "",
+  "integrationNote": "No external form backend is configured yet. Update formspreeEndpoint in public/profile/contact.json to enable direct web submissions, or use the Email App action below.",
+  "profiles": [
+    {
+      "name": "Professional Email",
+      "handle": "sriarjun185@gmail.com",
+      "href": "mailto:sriarjun185@gmail.com"
+    },
+    {
+      "name": "Personal Email",
+      "handle": "arjunvenkadesh8@gmail.com",
+      "href": "mailto:arjunvenkadesh8@gmail.com"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "sri-arjun-46061a355",
+      "href": "https://www.linkedin.com/in/sri-arjun-46061a355"
+    },
+    {
+      "name": "GitHub",
+      "handle": "github.com/sriarjun2",
+      "href": "https://github.com/sriarjun2"
+    },
+    {
+      "name": "LeetCode",
+      "handle": "leetcode.com/u/sriarjun23",
+      "href": "https://leetcode.com/u/sriarjun23/"
+    }
+  ]
+}

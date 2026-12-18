@@ -1,0 +1,41 @@
+{
+  "logo": {
+    "source": "images/logo.svg",
+    "height": 38,
+    "width": 38
+  },
+  "sections": [
+    {
+      "title": "Home",
+      "href": "/"
+    },
+    {
+      "title": "About",
+      "href": "/about"
+    },
+    {
+      "title": "Skills",
+      "href": "/skills"
+    },
+    {
+      "title": "Education",
+      "href": "/education"
+    },
+    {
+      "title": "Projects",
+      "href": "/projects"
+    },
+    {
+      "title": "Experience",
+      "href": "/experience"
+    },
+    {
+      "title": "Resume",
+      "href": "/resume"
+    },
+    {
+      "title": "Contact",
+      "href": "/contact"
+    }
+  ]
+}

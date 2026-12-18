@@ -1,0 +1,16 @@
+{
+  "greeting": "Hi, I'm",
+  "name": "SRIARJUN.V",
+  "title": "Aspiring Software Developer",
+  "roles": [
+    "an Aspiring Software Developer",
+    "an AI & Data Science Student",
+    "a Java & Python Programmer",
+    "a Web Developer"
+  ],
+  "status": "Open to Internships & Software Dev Roles",
+  "tagline": "B.Tech AI & Data Science student at V.S.B. Engineering College, Karur — passionate about Java, Data Structures & Algorithms, web development, machine learning, and cloud computing.",
+  "profileImage": "images/about/profile.jpg",
+  "resumePath": "resume/Sriarjun_V_Resume.pdf",
+  "resumeFileName": "Sriarjun_V_Resume.pdf"
+}

@@ -1,0 +1,22 @@
+{
+  "about": "Hi, I'm **SRIARJUN.V**, an aspiring software developer currently pursuing my **B.Tech in Artificial Intelligence and Data Science** at **V.S.B. Engineering College, Karur, Tamil Nadu** (expected graduation: **2028**, current CGPA: **7.67**).\n\nMy journey into technology started with curiosity about how software systems work under the hood. Today, I focus on building a strong engineering core through **Java programming**, **Object-Oriented Programming**, and **Data Structures and Algorithms**, while sharpening my analytical thinking through consistent coding practice on LeetCode.\n\nAlongside core computer science coursework—including Fundamentals of Data Science and Algorithms (FDSA), Data Structures, Machine Learning Foundations, Database Management Systems (DBMS), and Operating Systems—I also work with **Python**, **HTML5**, **CSS3**, **JavaScript**, and foundational **AWS** cloud concepts.\n\nI enjoy solving real-world problems with clean, reliable code and am actively seeking opportunities to learn, collaborate on impactful software projects, and grow into a well-rounded software developer.",
+  "imageSource": "images/about/profile.jpg",
+  "highlights": [
+    {
+      "label": "Degree",
+      "value": "B.Tech – AI & Data Science"
+    },
+    {
+      "label": "Institution",
+      "value": "V.S.B. Engineering College, Karur"
+    },
+    {
+      "label": "Academic Standing",
+      "value": "CGPA 7.67 · Class of 2028"
+    },
+    {
+      "label": "Core Focus",
+      "value": "Java, DSA, Web Tech & Cloud"
+    }
+  ]
+}

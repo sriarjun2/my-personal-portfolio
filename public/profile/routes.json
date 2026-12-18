@@ -1,0 +1,39 @@
+{
+  "sections": [
+    {
+      "component": "About",
+      "path": "/about",
+      "headerTitle": "About"
+    },
+    {
+      "component": "Skills",
+      "path": "/skills",
+      "headerTitle": "Skills"
+    },
+    {
+      "component": "Education",
+      "path": "/education",
+      "headerTitle": "Education"
+    },
+    {
+      "component": "Projects",
+      "path": "/projects",
+      "headerTitle": "Projects"
+    },
+    {
+      "component": "Experience",
+      "path": "/experience",
+      "headerTitle": "Experience & Learning"
+    },
+    {
+      "component": "Resume",
+      "path": "/resume",
+      "headerTitle": "Resume"
+    },
+    {
+      "component": "Contact",
+      "path": "/contact",
+      "headerTitle": "Contact"
+    }
+  ]
+}

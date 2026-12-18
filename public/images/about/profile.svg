@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="400" height="450" role="img" aria-label="Sriarjun V portrait placeholder">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="450" fill="url(#bg-grad)" />
+  <circle cx="330" cy="70" r="110" fill="#818cf8" opacity="0.14" />
+  <circle cx="70" cy="390" r="120" fill="#c084fc" opacity="0.12" />
+  <g transform="translate(200 185)">
+    <circle cx="0" cy="0" r="88" fill="#141417" stroke="url(#accent-grad)" stroke-width="3" />
+    <circle cx="0" cy="-18" r="28" fill="url(#accent-grad)" opacity="0.9" />
+    <path d="M-46 52 C-46 22 -24 10 0 10 C24 10 46 22 46 52" fill="url(#accent-grad)" opacity="0.85" />
+  </g>
+  <text x="200" y="328" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#f4f4f5">SRIARJUN V</text>
+  <text x="200" y="356" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#a1a1aa">B.Tech AI &amp; Data Science</text>
+  <rect x="92" y="382" width="216" height="30" rx="15" fill="rgba(129, 140, 248, 0.14)" stroke="rgba(129, 140, 248, 0.35)" />
+  <text x="200" y="401" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#c7d2fe">Replace with profile photo</text>
+</svg>

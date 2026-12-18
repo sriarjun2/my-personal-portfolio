@@ -1,0 +1,69 @@
+{
+  "projects": [
+    {
+      "image": "images/projects/smart-expense-tracker.svg",
+      "title": "Smart Expense Tracker",
+      "bodyText": "- Personal expense tracking application hosted on GitHub.\n- Focused on organizing daily expenses and practicing clean software development workflows.\n- Source code available on GitHub; live deployment link can be added when published.",
+      "links": [
+        {
+          "text": "GitHub",
+          "href": "https://github.com/sriarjun2/smart_expense_tracker"
+        }
+      ],
+      "tags": [
+        "Expense Tracking",
+        "Software Development",
+        "GitHub"
+      ]
+    },
+    {
+      "image": "images/projects/ml-reproducibility.svg",
+      "title": "ML Experiment Comparison & Reproducibility Platform",
+      "bodyText": "- A platform designed to compare machine learning experiments and improve reproducibility.\n- Built to organize model runs, evaluation metrics, and experiment configurations consistently.",
+      "statusNote": "Local / In-progress project — not yet pushed to GitHub",
+      "links": [],
+      "tags": [
+        "Python",
+        "Machine Learning",
+        "Reproducibility",
+        "Data Analysis"
+      ]
+    },
+    {
+      "image": "images/projects/java-dsa.svg",
+      "title": "Java DSA Practice Repository",
+      "bodyText": "- A collection of Java programming exercises and Data Structures and Algorithms practice problems.\n- Covers problem-solving patterns, core data structures, and algorithmic thinking.",
+      "statusNote": "Repository URL placeholder — update with GitHub repo link when published",
+      "links": [
+        {
+          "text": "LeetCode Profile",
+          "href": "https://leetcode.com/u/sriarjun23/"
+        }
+      ],
+      "tags": [
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "OOP"
+      ]
+    },
+    {
+      "image": "images/projects/portfolio-cover.svg",
+      "title": "Personal Portfolio Website",
+      "bodyText": "- My own professional portfolio website featuring a dark-first bento-grid layout and light/dark theme toggle.\n- Built with **React** and **Vite**, driven by structured JSON configuration files for easy maintenance.",
+      "statusNote": "Add repository and live deployment URLs in public/profile/projects.json",
+      "links": [
+        {
+          "text": "GitHub Profile",
+          "href": "https://github.com/sriarjun2"
+        }
+      ],
+      "tags": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "CSS3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "intro": "Technologies, core computer science foundations, and developer tools I work with—grounded in my academic coursework, coding practice, and project experience.",
+  "note": "Editable configuration: add or update skills (such as React or IntelliJ IDEA) in public/profile/skills.json as your toolkit grows.",
+  "skills": [
+    {
+      "title": "Programming Languages",
+      "items": [
+        {
+          "icon": "images/skills/java.png",
+          "title": "Java"
+        },
+        {
+          "icon": "images/skills/python.png",
+          "title": "Python"
+        },
+        {
+          "icon": "images/skills/js.png",
+          "title": "JavaScript"
+        }
+      ]
+    },
+    {
+      "title": "Core Computer Science",
+      "items": [
+        {
+          "icon": "images/skills/dsa.svg",
+          "title": "Data Structures & Algorithms"
+        },
+        {
+          "icon": "images/skills/oop.svg",
+          "title": "Object-Oriented Programming"
+        },
+        {
+          "icon": "images/skills/problem-solving.svg",
+          "title": "Problem Solving"
+        },
+        {
+          "icon": "images/skills/dbms.svg",
+          "title": "DBMS & OS"
+        }
+      ]
+    },
+    {
+      "title": "Web Development",
+      "items": [
+        {
+          "icon": "images/skills/html.png",
+          "title": "HTML5"
+        },
+        {
+          "icon": "images/skills/css.png",
+          "title": "CSS3"
+        },
+        {
+          "icon": "images/skills/js.png",
+          "title": "JavaScript"
+        }
+      ]
+    },
+    {
+      "title": "AI, Data Science & Cloud",
+      "items": [
+        {
+          "icon": "images/skills/ml.svg",
+          "title": "Machine Learning"
+        },
+        {
+          "icon": "images/skills/data-analysis.svg",
+          "title": "Data Analysis & Stats"
+        },
+        {
+          "icon": "images/skills/aws.svg",
+          "title": "Basics of AWS"
+        }
+      ]
+    },
+    {
+      "title": "Developer Tools",
+      "items": [
+        {
+          "icon": "images/skills/git.png",
+          "title": "Git"
+        },
+        {
+          "icon": "images/skills/github.svg",
+          "title": "GitHub"
+        },
+        {
+          "icon": "images/skills/vscode.svg",
+          "title": "VS Code"
+        }
+      ]
+    }
+  ]
+}

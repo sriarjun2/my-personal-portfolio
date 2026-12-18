@@ -1,0 +1,21 @@
+{
+  "education": [
+    {
+      "title": "2024 – 2028 (Expected Graduation)",
+      "cardTitle": "B.Tech – Artificial Intelligence & Data Science",
+      "cardSubtitle": "V.S.B. Engineering College, Karur, Tamil Nadu",
+      "cardDetailedText": "CGPA: 7.67 · Department of Artificial Intelligence and Data Science",
+      "coursework": [
+        "Fundamentals of Data Science & Algorithms (FDSA)",
+        "Data Structures",
+        "Machine Learning Foundations (Backpropagation)",
+        "Database Management Systems (DBMS)",
+        "Operating Systems"
+      ],
+      "icon": {
+        "src": "images/education/vsb-crest.svg",
+        "alt": "V.S.B. Engineering College crest"
+      }
+    }
+  ]
+}

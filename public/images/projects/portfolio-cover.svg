@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Personal Portfolio Website">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="60%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="acc4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg4)" />
+  <rect x="44" y="44" width="356" height="170" rx="16" fill="#141417" stroke="rgba(255,255,255,0.10)" />
+  <rect x="416" y="44" width="180" height="170" rx="16" fill="url(#acc4)" />
+  <rect x="44" y="230" width="268" height="86" rx="16" fill="#141417" stroke="rgba(255,255,255,0.10)" />
+  <rect x="328" y="230" width="268" height="86" rx="16" fill="#141417" stroke="rgba(255,255,255,0.10)" />
+  <text x="72" y="96" font-family="JetBrains Mono, monospace" font-size="11" fill="#818cf8" letter-spacing="2">BENTO PORTFOLIO</text>
+  <text x="72" y="138" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#f4f4f5">SRIARJUN.V</text>
+  <text x="72" y="168" font-family="JetBrains Mono, monospace" font-size="13" fill="#a1a1aa">React + Vite + Dark/Light UI</text>
+  <text x="506" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#ffffff">SV</text>
+</svg>

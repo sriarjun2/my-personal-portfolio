@@ -1,0 +1,45 @@
+{
+  "filePath": "resume/Sriarjun_V_Resume.pdf",
+  "fileName": "Sriarjun_V_Resume.pdf",
+  "note": "To replace with your own exported PDF, overwrite public/resume/Sriarjun_V_Resume.pdf or update filePath in public/profile/resume.json.",
+  "profile": {
+    "name": "SRIARJUN.V",
+    "headline": "AI & Data Science Student · Aspiring Software Developer",
+    "location": "Salem, Tamil Nadu",
+    "email": "sriarjun185@gmail.com",
+    "personalEmail": "arjunvenkadesh8@gmail.com",
+    "phone": "+91 8248045944",
+    "summary": "B.Tech student in Artificial Intelligence and Data Science with a foundation in Java, Python, web technologies, and machine learning, currently building cloud computing skills through AWS preparation.",
+    "education": {
+      "degree": "B.Tech – Artificial Intelligence & Data Science",
+      "college": "V.S.B. Engineering College, Karur, Tamil Nadu",
+      "cgpa": "7.67",
+      "expectedGraduation": "2028"
+    },
+    "skills": [
+      { "group": "Languages", "items": "Java, Python, HTML5, CSS3, JavaScript" },
+      { "group": "Cloud & DevOps", "items": "Basics of AWS" },
+      { "group": "AI & Data Science", "items": "Machine Learning algorithms, Data Analysis, Statistical Logic" },
+      { "group": "Developer Tools", "items": "Git, GitHub, VS Code" }
+    ],
+    "certifications": [
+      {
+        "title": "Tata Consultancy Services (TCS) Certification",
+        "date": "Issued: Jan 2026",
+        "detail": "Completed professional foundational certification program focusing on industry-standard software engineering methodologies."
+      },
+      {
+        "title": "AWS Cloud Certifications",
+        "date": "In Progress / Preparation",
+        "detail": "Building core competencies in cloud architecture, security, compliance, and scalable cloud infrastructure."
+      }
+    ],
+    "coursework": [
+      "Fundamentals of Data Science and Algorithms (FDSA)",
+      "Data Structures",
+      "Machine Learning Foundations (Backpropagation)",
+      "Database Management Systems (DBMS)",
+      "Operating Systems"
+    ]
+  }
+}

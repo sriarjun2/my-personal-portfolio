@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Java DSA Practice Repository">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg3)" />
+  <rect x="44" y="44" width="552" height="272" rx="18" fill="#141417" stroke="rgba(255,255,255,0.10)" />
+  <text x="76" y="90" font-family="JetBrains Mono, monospace" font-size="12" fill="#818cf8" letter-spacing="2">CORE CS &amp; ALGORITHMS</text>
+  <text x="76" y="130" font-family="Inter, sans-serif" font-size="25" font-weight="700" fill="#f4f4f5">Java DSA Practice</text>
+  <text x="76" y="160" font-family="Inter, sans-serif" font-size="25" font-weight="700" fill="#f4f4f5">Repository</text>
+  <g transform="translate(76 190)">
+    <rect width="488" height="94" rx="12" fill="#09090b" stroke="rgba(255,255,255,0.08)" />
+    <text x="20" y="34" font-family="JetBrains Mono, monospace" font-size="13" fill="#c084fc">public class Solution {</text>
+    <text x="36" y="56" font-family="JetBrains Mono, monospace" font-size="13" fill="#a1a1aa">// Arrays, Trees, Graphs, DP &amp; OOP</text>
+    <text x="20" y="78" font-family="JetBrains Mono, monospace" font-size="13" fill="#818cf8">}</text>
+  </g>
+</svg>

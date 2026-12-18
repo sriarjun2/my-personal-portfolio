@@ -1,0 +1,24 @@
+{
+  "social": [
+    {
+      "network": "linkedin",
+      "href": "https://www.linkedin.com/in/sri-arjun-46061a355",
+      "label": "LinkedIn"
+    },
+    {
+      "network": "github",
+      "href": "https://github.com/sriarjun2",
+      "label": "GitHub"
+    },
+    {
+      "network": "leetcode",
+      "href": "https://leetcode.com/u/sriarjun23/",
+      "label": "LeetCode"
+    },
+    {
+      "network": "email",
+      "href": "mailto:sriarjun185@gmail.com",
+      "label": "Email"
+    }
+  ]
+}
