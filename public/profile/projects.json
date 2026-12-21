@@ -1,5 +1,34 @@
+
 {
   "projects": [
+    {
+      "image": "images/projects/todo-list/dashboard.png",
+      "screenshots": [
+        "images/projects/todo-list/dashboard.png",
+        "images/projects/todo-list/tasks.png",
+        "images/projects/todo-list/analytics.png",
+        "images/projects/todo-list/tools.png"
+      ],
+      "title": "Modern To-Do List",
+      "bodyText": "- A modern, responsive task management application designed to organize daily activities and improve productivity.\n- Supports one-time, daily, weekly, and monthly recurring tasks with completion history and streak tracking.\n- Includes calendar scheduling, task priorities, categories, search, filters, dashboard, and productivity analytics.\n- Uses browser LocalStorage to save tasks and maintain data between sessions.",
+      "links": [
+        {
+          "text": "Live Demo",
+          "href": "https://my-todo-list-vwkt.vercel.app"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/sriarjun2/my-todo-list"
+        }
+      ],
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "LocalStorage",
+        "Responsive Design"
+      ]
+    },
     {
       "image": "images/projects/smart-expense-tracker.svg",
       "title": "Smart Expense Tracker",
@@ -14,19 +43,6 @@
         "Expense Tracking",
         "Software Development",
         "GitHub"
-      ]
-    },
-    {
-      "image": "images/projects/ml-reproducibility.svg",
-      "title": "ML Experiment Comparison & Reproducibility Platform",
-      "bodyText": "- A platform designed to compare machine learning experiments and improve reproducibility.\n- Built to organize model runs, evaluation metrics, and experiment configurations consistently.",
-      "statusNote": "Local / In-progress project — not yet pushed to GitHub",
-      "links": [],
-      "tags": [
-        "Python",
-        "Machine Learning",
-        "Reproducibility",
-        "Data Analysis"
       ]
     },
     {
@@ -50,7 +66,7 @@
     {
       "image": "images/projects/portfolio-cover.svg",
       "title": "Personal Portfolio Website",
-      "bodyText": "- My own professional portfolio website featuring a dark-first bento-grid layout and light/dark theme toggle.\n- Built with **React** and **Vite**, driven by structured JSON configuration files for easy maintenance.",
+      "bodyText": "- My own professional portfolio website featuring a dark-first bento-grid layout and light/dark theme toggle.\n- Built with React and Vite, driven by structured JSON configuration files for easy maintenance.",
       "statusNote": "Add repository and live deployment URLs in public/profile/projects.json",
       "links": [
         {
