@@ -86,7 +86,7 @@ function Home() {
                   className="hero-photo-img"
                 />
                 <div className="hero-photo-caption">
-                  <span className="hero-photo-initials">{initialsOf(data?.name)}</span>
+                  <span className="hero-photo-initials">SA</span>
                   <span className="hero-photo-meta">B.Tech AI &amp; DS · 2028</span>
                 </div>
               </div>
