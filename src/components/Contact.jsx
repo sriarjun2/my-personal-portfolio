@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from 'react';
 import PropTypes from 'prop-types';
 import { Fade } from 'react-awesome-reveal';
@@ -12,6 +13,9 @@ const initialForm = {
   subject: '',
   message: '',
 };
+
+// Your WhatsApp number with country code (without + or spaces)
+const WHATSAPP_NUMBER = '918248045944';
 
 function Contact({ header }) {
   const [data, setData] = useState(null);
@@ -31,6 +35,7 @@ function Contact({ header }) {
   const handleChange = (event) => {
     const { name, value } = event.target;
     setForm((prev) => ({ ...prev, [name]: value }));
+
     if (status.type !== 'idle') {
       setStatus({ type: 'idle', message: '' });
     }
@@ -38,6 +43,7 @@ function Contact({ header }) {
 
   const handleCopyEmail = async (emailValue, fieldKey) => {
     if (!emailValue || !navigator?.clipboard) return;
+
     try {
       await navigator.clipboard.writeText(emailValue);
       setCopiedField(fieldKey);
@@ -51,13 +57,19 @@ function Contact({ header }) {
     const recipient = data?.email || 'sriarjun185@gmail.com';
     const subjectText = form.subject.trim() || 'Portfolio Inquiry';
     const bodyText = `Hi Sriarjun,\n\n${form.message.trim()}\n\nFrom: ${form.name.trim()} (${form.email.trim()})`;
+
     return `mailto:${recipient}?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
   };
 
-  const handleSubmit = async (event) => {
+  const handleSubmit = (event) => {
     event.preventDefault();
 
-    if (!form.name.trim() || !form.email.trim() || !form.subject.trim() || !form.message.trim()) {
+    if (
+      !form.name.trim()
+      || !form.email.trim()
+      || !form.subject.trim()
+      || !form.message.trim()
+    ) {
       setStatus({
         type: 'error',
         message: 'Please fill out your name, email, subject, and message before submitting.',
@@ -65,47 +77,43 @@ function Contact({ header }) {
       return;
     }
 
-    const endpoint = data?.formspreeEndpoint?.trim();
-    if (!endpoint) {
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(form.email.trim())) {
       setStatus({
-        type: 'unconfigured',
-        message: data?.integrationNote
-          || 'No backend email service is configured yet. Use the "Open in Email App" button below to send your message directly.',
+        type: 'error',
+        message: 'Please enter a valid email address.',
       });
       return;
     }
 
-    setStatus({ type: 'submitting', message: 'Sending your message...' });
-    try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify(form),
-      });
+    const whatsappMessage = [
+      'Hello Sri Arjun!',
+      '',
+      'I contacted you through your portfolio website.',
+      '',
+      `Name: ${form.name.trim()}`,
+      `Email: ${form.email.trim()}`,
+      `Subject: ${form.subject.trim()}`,
+      '',
+      'Message:',
+      form.message.trim(),
+    ].join('\n');
 
-      if (!response.ok) {
-        throw new Error('Failed to submit form');
-      }
+    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
 
-      setForm(initialForm);
-      setStatus({
-        type: 'success',
-        message: 'Thank you! Your message has been sent.',
-      });
-    } catch (err) {
-      setStatus({
-        type: 'error',
-        message: 'Unable to send via the form service right now. Please use the email button below instead.',
-      });
-    }
+    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+
+    setStatus({
+      type: 'success',
+      message: 'WhatsApp opened with your message. Please press Send in WhatsApp to deliver it.',
+    });
   };
 
   return (
     <>
       <Header title={header} />
+
       {data ? (
         <div className="section-content-container">
           <Fade triggerOnce>
@@ -192,6 +200,7 @@ function Contact({ header }) {
                         required
                       />
                     </div>
+
                     <div className="contact-field">
                       <label htmlFor="contact-email">Email</label>
                       <input
@@ -239,14 +248,6 @@ function Contact({ header }) {
                       aria-live="polite"
                     >
                       <p>{status.message}</p>
-                      {status.type === 'unconfigured' && (
-                        <a
-                          href={buildMailtoHref()}
-                          className="btn-pill btn-accent contact-mailto-btn"
-                        >
-                          Open in Email App ↗
-                        </a>
-                      )}
                     </div>
                   )}
 
@@ -254,10 +255,10 @@ function Contact({ header }) {
                     <button
                       type="submit"
                       className="btn-pill btn-accent"
-                      disabled={status.type === 'submitting'}
                     >
-                      {status.type === 'submitting' ? 'Sending...' : 'Send Message'}
+                      Send via WhatsApp
                     </button>
+
                     <a
                       href={buildMailtoHref()}
                       className="btn-pill btn-ghost"
@@ -270,7 +271,9 @@ function Contact({ header }) {
             </div>
           </Fade>
         </div>
-      ) : <FallbackSpinner />}
+      ) : (
+        <FallbackSpinner />
+      )}
     </>
   );
 }
