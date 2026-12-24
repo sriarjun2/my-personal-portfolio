@@ -1,6 +1,35 @@
-
 {
   "projects": [
+    {
+      "image": "images/projects/puretech/dashboard.png",
+"screenshots": [
+  "images/projects/puretech/dashboard.png",
+  "images/projects/puretech/employees.png",
+  "images/projects/puretech/customer-website.jpeg",
+  "images/projects/puretech/gallery.png"
+],
+      "title": "Pure Tech – Business Management System",
+      "bodyText": "- A full-stack business management platform developed for my father's Electrical & Plumbing Services business.\n- Includes an owner dashboard, employee management, attendance tracking, and expense management.\n- Provides customer registration, login, enquiries, reviews, and project photo gallery.\n- Implements role-based authentication, database security, and access control using Supabase.\n- Deployed as a live production website using Vercel.",
+      "links": [
+        {
+          "text": "Live Demo",
+          "href": "https://pure-tech-management.vercel.app"
+        },
+        {
+          "text": "GitHub Showcase",
+          "href": "https://github.com/sriarjun2/pure-tech-project-demo"
+        }
+      ],
+      "tags": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "Supabase",
+        "PostgreSQL",
+        "Authentication",
+        "Vercel"
+      ]
+    },
     {
       "image": "images/projects/todo-list/dashboard.png",
       "screenshots": [
