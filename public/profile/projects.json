@@ -1,15 +1,16 @@
+
 {
   "projects": [
     {
       "image": "images/projects/puretech/dashboard.png",
-"screenshots": [
-  "images/projects/puretech/dashboard.png",
-  "images/projects/puretech/employees.png",
-  "images/projects/puretech/customer-website.jpeg",
-  "images/projects/puretech/gallery.png"
-],
+      "screenshots": [
+        "images/projects/puretech/dashboard.png",
+        "images/projects/puretech/employees.png",
+        "images/projects/puretech/customer-website.jpeg",
+        "images/projects/puretech/gallery.png"
+      ],
       "title": "Pure Tech – Business Management System",
-      "bodyText": "- A full-stack business management platform developed for my father's Electrical & Plumbing Services business.\n- Includes an owner dashboard, employee management, attendance tracking, and expense management.\n- Provides customer registration, login, enquiries, reviews, and project photo gallery.\n- Implements role-based authentication, database security, and access control using Supabase.\n- Deployed as a live production website using Vercel.",
+      "bodyText": "- A full-stack business management platform developed for an electrical and plumbing services business.\n- Includes owner and employee dashboards, attendance tracking, employee management, and expense management.\n- Provides customer registration, login, enquiries, reviews, and a public project photo gallery.\n- Implements role-based authentication and database access control using Supabase and PostgreSQL Row Level Security.\n- Deployed as a live production website using Vercel.",
       "links": [
         {
           "text": "Live Demo",
@@ -27,6 +28,7 @@
         "Supabase",
         "PostgreSQL",
         "Authentication",
+        "RLS",
         "Vercel"
       ]
     },
@@ -38,8 +40,8 @@
         "images/projects/todo-list/analytics.png",
         "images/projects/todo-list/tools.png"
       ],
-      "title": "Modern To-Do List",
-      "bodyText": "- A modern, responsive task management application designed to organize daily activities and improve productivity.\n- Supports one-time, daily, weekly, and monthly recurring tasks with completion history and streak tracking.\n- Includes calendar scheduling, task priorities, categories, search, filters, dashboard, and productivity analytics.\n- Uses browser LocalStorage to save tasks and maintain data between sessions.",
+      "title": "Interactive To-Do List",
+      "bodyText": "- A responsive task management application designed to organize daily activities and improve productivity.\n- Supports one-time, daily, weekly, and monthly recurring tasks with completion history and streak tracking.\n- Includes task priorities, categories, reminders, search, filtering, sorting, and productivity statistics.\n- Uses browser LocalStorage to preserve tasks between sessions.",
       "links": [
         {
           "text": "Live Demo",
@@ -59,55 +61,53 @@
       ]
     },
     {
-      "image": "images/projects/smart-expense-tracker.svg",
-      "title": "Smart Expense Tracker",
-      "bodyText": "- Personal expense tracking application hosted on GitHub.\n- Focused on organizing daily expenses and practicing clean software development workflows.\n- Source code available on GitHub; live deployment link can be added when published.",
+      "image": "images/projects/atmos/homepage.webp",
+      "screenshots": [
+        "images/projects/atmos/homepage.webp",
+        "images/projects/atmos/forecast.webp"
+      ],
+      "title": "Atmos – Live Weather Dashboard",
+      "bodyText": "- A responsive weather dashboard providing live weather conditions and forecast information for searched cities.\n- Integrates the Open-Meteo API to retrieve weather data.\n- Displays current temperature, weather conditions, wind speed, daily high and low temperatures, and a five-day forecast.\n- Includes city search and dynamically updates weather information.",
       "links": [
         {
           "text": "GitHub",
-          "href": "https://github.com/sriarjun2/smart_expense_tracker"
+          "href": "https://github.com/sriarjun2/atmos-live-weather-dashboard"
         }
       ],
       "tags": [
-        "Expense Tracking",
-        "Software Development",
-        "GitHub"
-      ]
-    },
-    {
-      "image": "images/projects/java-dsa.svg",
-      "title": "Java DSA Practice Repository",
-      "bodyText": "- A collection of Java programming exercises and Data Structures and Algorithms practice problems.\n- Covers problem-solving patterns, core data structures, and algorithmic thinking.",
-      "statusNote": "Repository URL placeholder — update with GitHub repo link when published",
-      "links": [
-        {
-          "text": "LeetCode Profile",
-          "href": "https://leetcode.com/u/sriarjun23/"
-        }
-      ],
-      "tags": [
-        "Java",
-        "Data Structures",
-        "Algorithms",
-        "OOP"
-      ]
-    },
-    {
-      "image": "images/projects/portfolio-cover.svg",
-      "title": "Personal Portfolio Website",
-      "bodyText": "- My own professional portfolio website featuring a dark-first bento-grid layout and light/dark theme toggle.\n- Built with React and Vite, driven by structured JSON configuration files for easy maintenance.",
-      "statusNote": "Add repository and live deployment URLs in public/profile/projects.json",
-      "links": [
-        {
-          "text": "GitHub Profile",
-          "href": "https://github.com/sriarjun2"
-        }
-      ],
-      "tags": [
-        "React",
-        "Vite",
+        "HTML5",
+        "CSS3",
         "JavaScript",
-        "CSS3"
+        "Open-Meteo API",
+        "REST API",
+        "Responsive Design"
+      ]
+    },
+    {
+      "image": "images/projects/electromart/homepage.webp",
+      "screenshots": [
+        "images/projects/electromart/homepage.webp",
+        "images/projects/electromart/products.webp"
+      ],
+      "title": "ElectroMart – Mini E-Commerce Application",
+      "bodyText": "- A responsive mini e-commerce storefront for browsing and selecting electronic products.\n- Includes dynamic product rendering, product search, and category-based filtering.\n- Supports shopping cart operations, quantity updates, item removal, and automatic price calculations.\n- Uses LocalStorage to persist cart data between browser sessions.\n- Includes a checkout preview and demo confirmation flow; it does not process real payments.",
+      "links": [
+        {
+          "text": "Live Demo",
+          "href": "https://electromart-sand.vercel.app"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/sriarjun2/electromart"
+        }
+      ],
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "DOM Manipulation",
+        "LocalStorage",
+        "Responsive Design"
       ]
     }
   ]
